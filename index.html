@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhavana Nagarajan | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #080d18;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #101a2d;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            color: #38a5ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        nav a:hover {
+            color: #38a5ff;
+        }
+
+        section {
+            padding: 65px 10%;
+        }
+
+        .home {
+            min-height: 350px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        h1 {
+            font-size: 42px;
+        }
+
+        h1 span, h2 {
+            color: #38a5ff;
+        }
+
+        .home p {
+            margin: 15px 0;
+            color: #c2cbd9;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #1679d1;
+            color: white;
+            padding: 10px 22px;
+            border-radius: 6px;
+            text-decoration: none;
+            width: fit-content;
+            margin-top: 15px;
+        }
+
+        .card {
+            background: #121d30;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 18px;
+            border: 1px solid #253653;
+        }
+
+        .card h3 {
+            color: #58b5ff;
+        }
+
+        .card p {
+            color: #c2cbd9;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #101a2d;
+            color: #aab7ca;
+        }
+
+        @media(max-width: 600px) {
+            h1 { font-size: 32px; }
+            nav { margin-top: 12px; }
+            nav a { margin: 5px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Bhavana N.</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+    <h1>Hello, I'm <span>Bhavana Nagarajan</span></h1>
+    <h2>AI & Data Science Student</h2>
+    <p>
+        Passionate about programming, problem solving
+        and exploring Artificial Intelligence.
+    </p>
+    <a href="#projects" class="btn">Explore My Work</a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            I am a second-year B.Tech Artificial Intelligence
+            and Data Science student. I am interested in Java,
+            Python, SQL and Data Science. I continuously
+            improve my technical skills through coding
+            practice and projects.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="card">
+        <p>Java | Python | SQL | HTML | CSS</p>
+        <p>Data Structures and Algorithms</p>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="card">
+        <h3>Diabetic Lifestyle Assistant</h3>
+        <p>
+            A project idea to support daily lifestyle
+            management through health tracking and reminders.
+        </p>
+        <p>Status: In Progress</p>
+    </div>
+
+    <div class="card">
+        <h3>Java Coding Practice</h3>
+        <p>
+            Practicing Java programming and problem solving
+            through coding challenges.
+        </p>
+    </div>
+</section>
+
+<section id="certifications">
+    <h2>Certifications</h2>
+    <div class="card">
+        <p>Java Basic - HackerRank</p>
+        <p>Python Basic - HackerRank</p>
+        <p>SQL Basic - HackerRank</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <div class="card">
+        <p>Email: YOUR_EMAIL</p>
+        <p>GitHub: github.com/bhavananagarajan73-dot</p>
+        <p>LinkedIn: YOUR_LINKEDIN_URL</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Bhavana Nagarajan | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
